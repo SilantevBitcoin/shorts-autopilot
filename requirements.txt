@@ -1,0 +1,23 @@
+# shorts-autopilot — Python dependencies
+# Tested with Python 3.12 on Windows / macOS / Linux.
+
+# --- Browser automation (TikTok, Instagram) ---
+# patchright is a stealth-patched fork of Playwright that hides automation
+# fingerprints. After install you must run:
+#   python -m patchright install chromium
+patchright>=1.48.0
+
+# --- Speech-to-text (subtitle generation in burn_short.py) ---
+# CPU build with int8 quantization works fine for short vertical videos.
+faster-whisper>=1.0.0
+
+# --- YouTube Data API v3 (upload_youtube_shorts.py) ---
+google-api-python-client>=2.140.0
+google-auth>=2.34.0
+google-auth-oauthlib>=1.2.0
+
+# --- Subscribe-button asset generation (_make_subscribe_*.py) ---
+Pillow>=10.4.0
+
+# --- .env loading ---
+python-dotenv>=1.0.1

@@ -1,0 +1,52 @@
+# Secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+scripts/tiktok_cookies.json
+scripts/instagram_cookies.json
+scripts/.tiktok_profile/
+scripts/.instagram_profile/
+
+# Debug dumps from browser automation
+scripts/_tt_debug/
+scripts/_ig_debug/
+scripts/_ig_debug_page.html
+scripts/_ig_debug_screenshot.png
+
+# Per-run state and logs
+shorts-video/state.json
+shorts-video/last_short_upload.json
+shorts-video/last_upload.json
+shorts-video/_tt_*.log
+shorts-video/_ig_*.log
+shorts-video/_yt_*.log
+
+# User content (videos, transcripts, generated texts)
+shorts-video/ready-shorts/*.mp4
+shorts-video/trans/*.srt
+shorts-video/trans/*.txt
+shorts-video/trans/*.json
+shorts-video/trans/*.ass
+shorts-video/text/[0-9]*.md
+shorts-video/published/
+
+# Per-user channel info (URL + niche). Copy !channel.example.md → !channel.md and fill in.
+shorts-video/text/!channel.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

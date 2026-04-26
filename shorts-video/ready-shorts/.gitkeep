@@ -1,0 +1,2 @@
+# Place your source vertical .mp4 files here as NNN.mp4 (e.g. 001.mp4, 002.mp4).
+# scripts/burn_short.py will read NNN.mp4 and produce NNN-s.mp4 (with subtitles + CTA overlay).

@@ -1,0 +1,66 @@
+Modified MIT License (Personal Use License)
+============================================
+
+Copyright (c) 2026 Egor Silantev
+
+IMPORTANT: This is NOT the standard MIT License. It adds a commercial-use
+clause that the original MIT License does not contain. Read the full text
+below before using this software.
+
+----------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute the Software for PERSONAL,
+NON-COMMERCIAL purposes only, subject to the following conditions:
+
+1. PERSONAL USE — FREE.
+   Personal use is permitted free of charge. "Personal use" means use by an
+   individual (not by a company, organization, or commercial entity) for
+   their own non-revenue-generating activity. This includes:
+     - personal social-media channels operated as a hobby,
+     - learning, experimentation, and educational use,
+     - non-commercial open-source contributions and forks.
+
+2. COMMERCIAL USE — REQUIRES SEPARATE LICENSE.
+   Any commercial use of the Software requires a separate written license
+   from the copyright holder. "Commercial use" includes, but is not limited
+   to:
+     - use by a for-profit company or organization,
+     - use as part of a product or service offered to paying customers,
+     - use in revenue-generating social-media operations
+       (sponsored content, brand accounts, paid promotions, ad-supported
+       channels operated as a business),
+     - integration into a SaaS, agency workflow, or client deliverable,
+     - resale, sublicensing, or commercial redistribution.
+
+   To obtain a commercial license, contact the author:
+     Email:    silantievegor@gmail.com
+     Telegram: @Silantev_youtube
+
+3. ATTRIBUTION.
+   The above copyright notice and this license notice shall be included
+   in all copies or substantial portions of the Software.
+
+4. NO WARRANTY.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+   OTHER DEALINGS IN THE SOFTWARE.
+
+5. PLATFORM TERMS OF SERVICE.
+   The Software automates uploads to TikTok, Instagram, and YouTube via
+   their public web interfaces and APIs. You are solely responsible for
+   ensuring that your use of the Software complies with the Terms of Service
+   of each platform. The author is not responsible for any account
+   suspension, content removal, or other consequences resulting from
+   platform-policy violations.
+
+----------------------------------------------------------------------
+
+If any term of this license is unclear or you are unsure whether your
+intended use qualifies as commercial, please ask the author before
+using the Software.
